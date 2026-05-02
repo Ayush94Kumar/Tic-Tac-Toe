@@ -1,0 +1,62 @@
+/* Center everything on the page and set a clean font */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f9f9f9;
+    margin-top: 50px;
+}
+
+/* Create the 3x3 grid for the board */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px); /* 3 columns, 100px wide */
+    grid-template-rows: repeat(3, 100px);    /* 3 rows, 100px tall */
+    gap: 5px; /* Space between the squares */
+    margin: 20px 0;
+}
+
+/* Style the individual buttons (cells) */
+.cell {
+    background-color: #ffffff;
+    border: 2px solid #333;
+    border-radius: 5px;
+    font-size: 3rem; /* Big text for the X and O */
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+/* Add a slight grey background when hovering over a cell */
+.cell:hover {
+    background-color: #e0e0e0;
+}
+
+/* Style the status text */
+#status {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 15px;
+    height: 30px; /* Keeps layout from jumping when text changes */
+}
+
+/* Style the restart button */
+#restart {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover effect for the restart button */
+#restart:hover {
+    background-color: #0056b3;
+}
